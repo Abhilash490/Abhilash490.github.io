@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhilash N | Portfolio Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="profile">
+        <div class="profile-top">
+            <img src="assets/profile.jpg" alt="Profile photo">
+            <span class="status">● OPEN</span>
+        </div>
+
+        <h2>Abhilash N</h2>
+        <p class="role">Aspiring Data Analyst</p>
+        <p class="location">Karnataka, India</p>
+    </div>
+
+    <nav class="navigation">
+
+        <button class="nav-link active" data-page="dashboard">
+            <i class="fa-solid fa-table-cells-large"></i>
+            Dashboard
+        </button>
+
+        <button class="nav-link" data-page="about">
+            <i class="fa-regular fa-user"></i>
+            About Me
+        </button>
+
+        <button class="nav-link" data-page="experience">
+            <i class="fa-solid fa-briefcase"></i>
+            Experience
+        </button>
+
+        <button class="nav-link" data-page="projects">
+            <i class="fa-solid fa-rocket"></i>
+            Projects
+        </button>
+
+        <button class="nav-link" data-page="skills">
+            <i class="fa-solid fa-code"></i>
+            Skills
+        </button>
+
+        <button class="nav-link" data-page="contact">
+            <i class="fa-regular fa-envelope"></i>
+            Contact
+        </button>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+        <a href="https://www.linkedin.com/in/abhilash-n-572522311/"
+        target="_blank" rel="noopener">
+            <i class="fa-brands fa-linkedin"></i>
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/Abhilash490"
+        target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i>
+            GitHub
+        </a>
+
+        <a href="assets/resume.pdf" download class="resume-btn">
+            <i class="fa-solid fa-download"></i>
+            Export Resume
+        </a>
+
+        <div class="updated">
+            PORTFOLIO STATUS
+            <p>Open to opportunities</p>
+        </div>
+
+    </div>
+</aside>
+
+<!-- MOBILE MENU -->
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Toggle navigation" aria-expanded="false">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+<!-- MAIN CONTENT -->
+
+<main class="main-content">
+
+    <!-- DASHBOARD PAGE -->
+
+    <section class="page active" id="dashboard">
+
+        <div class="page-header">
+            <p class="eyebrow">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Analytics Dashboard
+            </p>
+
+            <h1>Career at a Glance</h1>
+
+            <p class="description">
+                Transforming raw data into meaningful insights.
+                Passionate about Data Analytics, Business Intelligence,
+                Machine Learning and AI-driven solutions.
+            </p>
+        </div>
+
+        <!-- KPI CARDS -->
+
+        <div class="kpi-grid">
+
+            <div class="kpi-card">
+                <div class="kpi-top">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>EDUCATION</span>
+                </div>
+                <h2>2026</h2>
+                <p>Engineering Graduate</p>
+                <svg viewBox="0 0 200 40" class="sparkline">
+                    <path d="M0 35 Q25 35 45 20 T90 25 T140 12 T200 18"/>
+                </svg>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-top">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span>PROJECTS</span>
+                </div>
+                <h2>05</h2>
+                <p>Technical Projects</p>
+                <svg viewBox="0 0 200 40" class="sparkline">
+                    <path d="M0 35 Q30 10 60 25 T120 15 T200 5"/>
+                </svg>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-top">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>INTERNSHIP</span>
+                </div>
+                <h2>01</h2>
+                <p>Data Science & Analytics</p>
+                <svg viewBox="0 0 200 40" class="sparkline">
+                    <path d="M0 30 Q40 35 65 15 T130 20 T200 8"/>
+                </svg>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-top">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>CAREER LEVEL</span>
+                </div>
+                <h2>Fresher</h2>
+                <p>Ready to Learn & Grow</p>
+                <svg viewBox="0 0 200 40" class="sparkline">
+                    <path d="M0 35 Q40 20 70 30 T130 12 T200 5"/>
+                </svg>
+            </div>
+
+        </div>
+
+        <!-- QUICK STATISTICS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Python</h3>
+                <p>PROGRAMMING</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>MySQL</h3>
+                <p>DATABASE</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Power BI</h3>
+                <p>VISUALIZATION</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>ML</h3>
+                <p>MACHINE LEARNING</p>
+            </div>
+
+        </div>
+
+        <!-- CAREER AND EXPERTISE -->
+
+        <div class="dashboard-grid">
+
+            <div class="panel">
+
+                <h3 class="panel-title">CAREER TRAJECTORY</h3>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon gold">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-info">
+                        <h4>Engineering Graduate</h4>
+                        <p>Electronics & Communication Engineering</p>
+                        <small>Adhichunchanagiri Institute of Technology</small>
+                    </div>
+                    <span class="year">2022 – 2026</span>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon purple">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-info">
+                        <h4>Palle Technology</h4>
+                        <p>Data Science & Data Analytics Intern</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon blue">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="timeline-info">
+                        <h4>Independent Projects</h4>
+                        <p>Data Analytics, AI & Web Development</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="panel">
+
+                <h3 class="panel-title">TECHNICAL EXPERTISE</h3>
+
+                <div class="expertise-item">
+                    <i class="fa-solid fa-database"></i>
+                    <div>
+                        <h4>SQL & MySQL</h4>
+                        <p>Queries, joins and data cleaning</p>
+                    </div>
+                </div>
+
+                <div class="expertise-item">
+                    <i class="fa-brands fa-python"></i>
+                    <div>
+                        <h4>Python</h4>
+                        <p>Pandas, NumPy and data analysis</p>
+                    </div>
+                </div>
+
+                <div class="expertise-item">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <div>
+                        <h4>Power BI</h4>
+                        <p>Dashboards and visualization</p>
+                    </div>
+                </div>
+
+                <div class="expertise-item">
+                    <i class="fa-solid fa-brain"></i>
+                    <div>
+                        <h4>Machine Learning</h4>
+                        <p>Classification and model evaluation</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HIRE ME BANNER -->
+
+        <div class="hire-banner">
+            <div class="hire-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+
+            <div>
+                <h3>Ready to Hire?</h3>
+                <p>Available for entry-level opportunities.
+                   Explore my projects or contact me directly.</p>
+            </div>
+
+            <button class="gold-btn" data-target="contact">
+                Contact Me
+            </button>
+        </div>
+
+    </section>
+
+    <!-- ABOUT PAGE -->
+
+    <section class="page" id="about">
+
+        <div class="page-header">
+            <p class="eyebrow">Personal Profile</p>
+            <h1>About Me</h1>
+            <p class="description">My background and career interests.</p>
+        </div>
+
+        <div class="panel about-panel">
+
+            <img src="assets/profile.jpg" alt="Profile photo">
+
+            <div>
+                <h2>Abhilash N</h2>
+                <p class="gold-text">Aspiring Data Analyst | SQL Developer</p>
+
+                <p>
+                    I am a 2026 Electronics and Communication Engineering
+                    graduate from Adhichunchanagiri Institute of Technology.
+                </p>
+
+                <p>
+                    I am passionate about data analytics, data science
+                    and artificial intelligence. I have worked with Python,
+                    MySQL, Power BI and machine learning through internships
+                    and personal projects.
+                </p>
+
+                <p>
+                    I am a quick learner who enjoys solving technical
+                    problems and exploring new technologies.
+                </p>
+
+                <a href="assets/resume.pdf" download class="gold-btn">
+                    Download Resume
+                </a>
+            </div>
+
+        </div>
+
+        <div class="panel education-panel">
+            <h3>Education</h3>
+            <h4>Bachelor of Engineering</h4>
+            <p>Electronics and Communication Engineering</p>
+            <p>Adhichunchanagiri Institute of Technology, Chikmagalur</p>
+            <p class="gold-text">2022 – 2026</p>
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE PAGE -->
+
+    <section class="page" id="experience">
+
+        <div class="page-header">
+            <p class="eyebrow">Professional Journey</p>
+            <h1>Experience</h1>
+            <p class="description">Internship and practical learning.</p>
+        </div>
+
+        <div class="panel experience-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+
+            <h2>Data Science & Data Analytics Intern</h2>
+            <p class="gold-text">Palley Technology</p>
+
+            <ul class="details-list">
+                <li>Performed data cleaning and exploratory data analysis.</li>
+                <li>Worked with Python, Pandas and NumPy.</li>
+                <li>Developed an Iris flower classification model.</li>
+                <li>Learned machine learning algorithms and model evaluation.</li>
+                <li>Explored SQL and data visualization techniques.</li>
+            </ul>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Machine Learning</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS PAGE -->
+
+    <section class="page" id="projects">
+
+        <div class="page-header">
+            <p class="eyebrow">Project Portfolio</p>
+            <h1>My Projects</h1>
+            <p class="description">
+                Practical applications of my technical knowledge.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <!-- PROJECT 1: CUSTOMER SHOPPING BEHAVIOUR ANALYSIS -->
+
+            <article class="panel project-card">
+
+                <div class="project-cover blue-cover">
+                    <i class="fa-solid fa-chart-column"></i>
+                </div>
+
+                <h2>Customer Shopping Behaviour Analysis</h2>
+
+                <p class="gold-text">Data Analytics Project | 2025</p>
+
+                <p>
+                    An end-to-end data analytics project focused on
+                    understanding customer purchasing behaviour,
+                    revenue drivers and business performance.
+                </p>
+
+                <ul class="details-list">
+
+                    <li>
+                        Analyzed 3,900+ customer records to identify
+                        purchasing patterns, seasonal trends, and
+                        revenue drivers.
+                    </li>
+
+                    <li>
+                        Cleaned and transformed datasets using Python
+                        and loaded processed data into PostgreSQL.
+                    </li>
+
+                    <li>
+                        Performed advanced SQL analysis covering
+                        customer lifetime value, revenue segmentation,
+                        subscription performance, and profitability.
+                    </li>
+
+                    <li>
+                        Built an interactive Power BI dashboard
+                        featuring KPI tracking, drill-down filters,
+                        and business insights.
+                    </li>
+
+                    <li>
+                        Generated actionable recommendations that
+                        improved understanding of customer purchasing
+                        behavior.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>PostgreSQL</span>
+                    <span>Power BI</span>
+                </div>
+
+                <a class="project-link"
+                href="https://github.com/Abhilash490/Customer_Behavior_Analysis"
+                target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    View Source Code
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT 2: DIABETES PREDICTION MODEL -->
+
+            <article class="panel project-card">
+
+                <div class="project-cover red-cover">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <h2>Diabetes Prediction Model</h2>
+
+                <p class="gold-text">Machine Learning Project</p>
+
+                <p>
+                    A machine learning project designed to predict
+                    diabetes using patient health data and
+                    classification algorithms.
+                </p>
+
+                <ul class="details-list">
+
+                    <li>
+                        Developed a Machine Learning model to predict
+                        diabetes from patient health data, including
+                        data preprocessing and exploratory analysis.
+                    </li>
+
+                    <li>
+                        Trained and compared Logistic Regression,
+                        Decision Tree, Random Forest, and KNN
+                        classification algorithms.
+                    </li>
+
+                    <li>
+                        Evaluated performance using accuracy, precision,
+                        recall, F1-score, confusion matrix, and ROC-AUC,
+                        achieving up to 85% accuracy.
+                    </li>
+
+                    <li>
+                        Applied feature scaling, hyperparameter tuning,
+                        and data visualization to improve model
+                        performance.
+                    </li>
+
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Machine Learning</span>
+                </div>
+                <a class="project-link"
+                href="https://github.com/Abhilash490/Diabetics-Prediction-"
+                target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    View Source Code
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT 3: SHOPEASY -->
+
+            <article class="panel project-card">
+
+                <div class="project-cover">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+                <h2>ShopEasy</h2>
+                <p class="gold-text">AI-Assisted E-Commerce Application</p>
+
+                <p>
+                    A full-stack e-commerce application built using
+                    AI-assisted development, Flask and MySQL.
+                </p>
+
+                <ul class="details-list">
+                    <li>Product search and shopping cart</li>
+                    <li>Customer registration and login</li>
+                    <li>Order and inventory management</li>
+                    <li>Admin dashboard and REST APIs</li>
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>REST API</span>
+                </div>
+
+                <a class="project-link"
+                href="https://github.com/Abhilash490/Shop-Easy"
+                target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    View Source Code
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT 4: IOT MULTIFIELD IRRIGATION -->
+
+            <article class="panel project-card">
+
+                <div class="project-cover green-cover">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <h2>IoT Multifield Irrigation</h2>
+                <p class="gold-text">Academic Engineering Project</p>
+
+                <p>
+                    An IoT-based automated irrigation system
+                    designed to monitor soil moisture and control
+                    water distribution across multiple fields.
+                </p>
+
+                <ul class="details-list">
+                    <li>Real-time soil moisture monitoring</li>
+                    <li>Automatic valve control</li>
+                    <li>Mobile application integration</li>
+                    <li>Firebase real-time database</li>
+                </ul>
+
+                <div class="tags">
+                    <span>STM32</span>
+                    <span>ESP32</span>
+                    <span>Firebase</span>
+                    <span>IoT</span>
+                </div>
+
+                <a class="project-link"
+                href="https://github.com/Abhilash490/IOT-controlled-multifield-irrigation-system"
+                target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    View Source Code
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </article>
+
+
+            <!-- PROJECT 5: IRIS FLOWER CLASSIFICATION -->
+
+            <article class="panel project-card">
+
+                <div class="project-cover purple-cover">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <h2>Iris Flower Classification</h2>
+                <p class="gold-text">Machine Learning Project</p>
+
+                <p>
+                    A supervised machine learning model that
+                    classifies Iris flower species using
+                    flower measurements.
+                </p>
+
+                <ul class="details-list">
+                    <li>Data preprocessing</li>
+                    <li>Exploratory data analysis</li>
+                    <li>Model training and testing</li>
+                    <li>Classification and evaluation</li>
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Scikit-learn</span>
+                    <span>Jupyter</span>
+                </div>
+
+                <a class="project-link"
+                href="https://github.com/Abhilash490/IRIS-FLOWER-CLASSIFICATION"
+                target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    View Source Code
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS PAGE -->
+
+    <section class="page" id="skills">
+
+        <div class="page-header">
+            <p class="eyebrow">Technical Knowledge</p>
+            <h1>My Skills</h1>
+            <p class="description">
+                Technologies and tools I have worked with.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="panel skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming and data analysis</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>MySQL</h3>
+                <p>SQL queries and databases</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-chart-column"></i>
+                <h3>Power BI</h3>
+                <p>Data visualization and dashboards</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-table"></i>
+                <h3>Pandas & NumPy</h3>
+                <p>Data cleaning and manipulation</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-brain"></i>
+                <h3>Machine Learning</h3>
+                <p>Classification and regression concepts</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-server"></i>
+                <h3>Flask</h3>
+                <p>Backend development and REST APIs</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>HTML, CSS and JavaScript</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-brands fa-github"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version control and project management</p>
+            </div>
+
+            <div class="panel skill-card">
+                <i class="fa-solid fa-microchip"></i>
+                <h3>Embedded Systems</h3>
+                <p>STM32, ESP32 and IoT</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT PAGE -->
+
+    <section class="page" id="contact">
+
+        <div class="page-header">
+            <p class="eyebrow">Let's Connect</p>
+            <h1>Contact Me</h1>
+            <p class="description">
+                Open to Data Analyst, SQL Developer and entry-level IT roles.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <a class="panel contact-card"
+            href="mailto:nabhilash490@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>Email</h3>
+                <p>Send me an email</p>
+            </a>
+
+            <a class="panel contact-card"
+            href="https://www.linkedin.com/in/abhilash-n-572522311/"
+            target="_blank" rel="noopener">
+                <i class="fa-brands fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <p>Connect professionally</p>
+            </a>
+
+            <a class="panel contact-card"
+            href="https://github.com/Abhilash490"
+            target="_blank" rel="noopener">
+                <i class="fa-brands fa-github"></i>
+                <h3>GitHub</h3>
+                <p>Explore my repositories</p>
+            </a>
+
+        </div>
+
+        <div class="panel availability">
+            <span class="status">● AVAILABLE</span>
+            <h2>Open to Work</h2>
+            <p>Available to join immediately.</p>
+            <p>Karnataka, India</p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Abhilash N. Personal Portfolio.
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
